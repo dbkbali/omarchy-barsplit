@@ -61,6 +61,20 @@ Click the **`󰘮`** icon on your bar to customize any connected monitor. Change
 
 > **Tip:** On first install (before any monitor is customized), `󰘮` appears on all monitors so you can open it from anywhere. Once you enable **Custom layout** on a monitor (such as your laptop's `eDP-1`), the icon stays only on customized monitors by default — switch **Icon: custom screens / all screens** in the popup footer anytime.
 
+### Hotkey
+
+BarSplit implements Omarchy's panel toggle contract (`open`/`close`/`opened`), so you can bind a Hyprland shortcut in `~/.config/hypr/bindings.lua`:
+
+```lua
+o.bind("SUPER + ALT + B", "BarSplit", { panel = "dbk.barsplit" })
+```
+
+Or toggle it from the CLI (or Omaplug's shortcut picker):
+
+```bash
+omarchy-shell shell toggle dbk.barsplit
+```
+
 ### Requirements & Dependencies
 
 - **Omarchy 4.6+** with the built-in Quickshell bar (`omarchy.bar`).

@@ -94,6 +94,14 @@ BarWidget {
     ? Model.normalizeLayout(editingProfileMatch.profile.layout, root.moduleName)
     : Model.extractGlobalLayout(root.bar ? root.bar.layoutConfig : null, root.moduleName)
 
+  readonly property bool opened: popupOpen
+
+  function open() {
+    editingScreenKey = ownScreenKey
+    applyNow()
+    popupOpen = true
+  }
+
   function close() {
     popupOpen = false
   }
