@@ -61,6 +61,20 @@ Click the **`󰘮`** icon on your bar to customize any connected monitor. Change
 
 > **Tip:** On first install (before any monitor is customized), `󰘮` appears on all monitors so you can open it from anywhere. Once you enable **Custom layout** on a monitor (such as your laptop's `eDP-1`), the icon stays only on customized monitors by default — switch **Icon: custom screens / all screens** in the popup footer anytime.
 
+### Requirements & Dependencies
+
+- **Omarchy 4.6+** with the built-in Quickshell bar (`omarchy.bar`).
+- **No external runtime dependencies** — pure QML and JavaScript running inside Omarchy's shell (no background daemons, no subprocesses, no network access).
+- Node.js is only needed if you run the optional unit test suite (`./tests/run.sh`).
+
+## Remove
+
+```bash
+omarchy plugin remove dbk.barsplit
+```
+
+Removing or disabling BarSplit cleanly restores all monitors to your standard `bar.layout`.
+
 ---
 
 ## Configuration
