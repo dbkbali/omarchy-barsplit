@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a bug or compatibility issue with BarSplit
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected to see.
+    validations:
+      required: true
+  - type: input
+    id: omarchy-version
+    attributes:
+      label: Omarchy version
+      description: Output of `omarchy version`
+      placeholder: "e.g. 4.6.1-1"
+    validations:
+      required: true
+  - type: textarea
+    id: monitors
+    attributes:
+      label: Monitor setup
+      description: Output of `hyprctl monitors` (or describe your displays and scaling)
+      render: text
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs (optional)
+      description: Any warnings/errors from `journalctl --user -n 50 | grep omarchy-shell`
+      render: text
