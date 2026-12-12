@@ -1,0 +1,20 @@
+{
+  "tooltip": "BarSplit — per-monitor bar layouts",
+  "title": "BarSplit",
+  "count": "%1 shown",
+  "mode.mirror": "Mirror main",
+  "mode.custom": "Custom layout",
+  "tab.left": "Left",
+  "tab.centerBegin": "◀ Ctr",
+  "tab.center": "Center",
+  "tab.centerEnd": "Ctr ▶",
+  "tab.right": "Right",
+  "mirror.hint": "This monitor mirrors your main bar layout. Switch to Custom layout to pick and arrange its own widgets.",
+  "heading.emptySection": "No widgets in this section yet",
+  "heading.hidden": "Hidden on this monitor (click + to add here)",
+  "heading.allShown": "All bar widgets are shown on this monitor",
+  "action.compact": "Compact preset",
+  "action.copyMain": "Copy main",
+  "action.buttonMode.customized": "Icon: custom screens",
+  "action.buttonMode.all": "Icon: all screens"
+}

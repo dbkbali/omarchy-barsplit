@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "dbk.barsplit",
+  "name": "BarSplit",
+  "version": "1.0.0",
+  "author": "dbk",
+  "license": "MIT",
+  "description": "Independent 5-section per-monitor bar layouts inside the stock Omarchy bar — keeping every service-backed widget working.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "BarSplit",
+    "description": "Customize which widgets appear in Left, Left of Center, Center, Right of Center, and Right on each monitor independently.",
+    "category": "Appearance",
+    "aliases": [
+      "barsplit",
+      "splitbar",
+      "multibar",
+      "per-screen",
+      "monitors"
+    ],
+    "defaultSection": "right",
+    "allowMultiple": false,
+    "defaults": {
+      "showButtonOn": "customized"
+    },
+    "schema": [
+      {
+        "key": "showButtonOn",
+        "type": "string",
+        "label": "Show toolbar button on ('customized' or 'all')",
+        "description": "Use 'customized' to show the BarSplit button only on monitors with a custom layout (keeping your main display clean), or 'all' to show it on every monitor."
+      }
+    ]
+  }
+}

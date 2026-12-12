@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Model.js unit tests
+        run: node --test tests/model.test.mjs
+
+      - name: Validate manifest.json structure
+        run: |
+          jq -e '
+            .schemaVersion == 1
+            and (.id | type == "string" and length > 0)
+            and (.name | type == "string" and length > 0)
+            and (.version | type == "string" and length > 0)
+            and (.kinds | type == "array" and index("bar-widget") != null)
+            and (.entryPoints.barWidget | type == "string" and length > 0)
+          ' manifest.json
+          test -f "$(jq -r '.entryPoints.barWidget' manifest.json)"
+          jq -e . i18n/en.json > /dev/null
